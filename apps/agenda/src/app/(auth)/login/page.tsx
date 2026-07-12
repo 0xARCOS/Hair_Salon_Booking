@@ -1,6 +1,7 @@
 "use client";
 
 import { useActionState } from "react";
+import Link from "next/link";
 import { Scissors, Loader2 } from "lucide-react";
 import { login, type AuthState } from "@/actions/auth";
 
@@ -67,6 +68,13 @@ export default function LoginPage() {
             "Acceder"
           )}
         </button>
+
+        <Link
+          href="/forgot-password"
+          className="block text-center text-sm text-muted-foreground hover:underline"
+        >
+          ¿Olvidaste tu contraseña?
+        </Link>
       </form>
     </div>
   );
